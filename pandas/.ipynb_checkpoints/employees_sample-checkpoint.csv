@@ -1,0 +1,51 @@
+EmployeeID,Name,Department,Age,Salary,City,YearsExperience
+1,Olivia,HR,22,93084,Seattle,1
+2,Quinn,Support,50,92538,Denver,13
+3,Isabella,Support,37,134363,Chicago,4
+4,Noah,Marketing,46,139547,Denver,7
+5,Grace,Finance,55,46047,Denver,3
+6,Peter,Support,34,96127,New York,11
+7,Mia,Marketing,44,135080,Boston,7
+8,Sophia,Support,44,87728,New York,13
+9,Thomas,Support,49,81785,Austin,3
+10,Ryan,HR,38,58933,Austin,4
+11,Charlie,HR,27,64614,Denver,8
+12,Thomas,Finance,25,48037,Seattle,8
+13,Emma,Support,58,87690,New York,9
+14,Karen,Finance,22,117779,Seattle,13
+15,Noah,HR,33,47651,Denver,9
+16,Charlie,Support,40,134729,Seattle,5
+17,Mia,HR,56,56422,Seattle,2
+18,Emma,Marketing,25,119908,Austin,2
+19,Emma,Marketing,43,110052,Boston,1
+20,Liam,Support,26,90947,Chicago,11
+21,Olivia,Sales,26,46917,Chicago,4
+22,Emma,Finance,49,120224,Denver,6
+23,Liam,Support,48,132599,New York,6
+24,Emma,Marketing,22,58580,Denver,6
+25,Emma,Finance,29,126103,Denver,6
+26,Liam,Sales,43,139362,Chicago,14
+27,Grace,HR,46,112707,Denver,6
+28,Thomas,HR,44,138071,Chicago,13
+29,Charlie,Finance,60,81452,Austin,10
+30,Quinn,Engineering,57,84423,Denver,9
+31,Isabella,Finance,59,122628,Denver,1
+32,David,Sales,58,62185,New York,13
+33,Quinn,Finance,27,103909,Chicago,12
+34,Grace,Sales,25,100365,Austin,7
+35,Noah,Sales,44,60332,Seattle,6
+36,Thomas,HR,40,117367,Austin,1
+37,Sophia,Marketing,44,121022,Denver,13
+38,Olivia,Marketing,34,52723,New York,10
+39,Emma,HR,44,79152,Seattle,8
+40,Karen,Finance,40,53872,Chicago,3
+41,Frank,Finance,57,47853,Chicago,6
+42,Olivia,Support,46,59755,Seattle,14
+43,Grace,Marketing,22,96760,Seattle,8
+44,Karen,HR,53,138816,Denver,7
+45,Mia,Sales,47,59313,Austin,3
+46,Sophia,Finance,38,88677,Denver,6
+47,Peter,Engineering,50,56666,Chicago,2
+48,Isabella,Marketing,40,113527,Austin,9
+49,Jack,HR,40,89452,Austin,11
+50,Liam,Marketing,43,60540,Chicago,11
